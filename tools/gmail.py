@@ -71,6 +71,3 @@ def read_recent_gmails():
 
     return "\n\n---\n\n".join(emails_text)
 
-if __name__ == "__main__":
-    result = read_recent_gmails()
-    print(result)
